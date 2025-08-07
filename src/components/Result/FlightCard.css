@@ -1,0 +1,9 @@
+.flight-card {
+  display: flex;
+  flex-direction: row;
+  border: solid 1px #a9a9a9;
+  gap: 2rem;
+  padding: 2rem;
+  border-radius: 20px;
+  background: #f7f7f7;
+} 
